@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Hydro Flask",
+    "capacityLiters": 1.0,
+    "material": "Stainless Steel",
+    "isInsulated": true,
+    "priceUSD": 39.95,
+    "heightCm": 28,
+    "lifespanYears": 10,
+    "canHoldHotAndCold": true,
+    "imageUrl": "https://example.com/images/hydroflask.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Nalgene",
+    "capacityLiters": 1.5,
+    "material": "Plastic",
+    "isInsulated": false,
+    "priceUSD": 14.99,
+    "heightCm": 30,
+    "lifespanYears": 5,
+    "canHoldHotAndCold": false,
+    "imageUrl": "https://example.com/images/nalgene.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "S'well",
+    "capacityLiters": 0.75,
+    "material": "Stainless Steel",
+    "isInsulated": true,
+    "priceUSD": 35.00,
+    "heightCm": 26,
+    "lifespanYears": 8,
+    "canHoldHotAndCold": true,
+    "imageUrl": "https://example.com/images/swell.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "CamelBak",
+    "capacityLiters": 1.2,
+    "material": "Plastic",
+    "isInsulated": true,
+    "priceUSD": 24.95,
+    "heightCm": 27,
+    "lifespanYears": 6,
+    "canHoldHotAndCold": true,
+    "imageUrl": "https://example.com/images/camelbak.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Contigo",
+    "capacityLiters": 0.7,
+    "material": "Plastic",
+    "isInsulated": false,
+    "priceUSD": 12.99,
+    "heightCm": 24,
+    "lifespanYears": 4,
+    "canHoldHotAndCold": false,
+    "imageUrl": "https://example.com/images/contigo.jpg"
+  }
+]
